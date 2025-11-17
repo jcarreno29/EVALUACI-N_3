@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Resultado Ejercicio 1</title>
+        <link href="../static/style.css" rel="stylesheet" type="text/css"/>
+    </head>
+    <body>
+        <div class="container">
+            <h1>FORMULARIO DE NOTAS</h1>
+            <div class="result-container">
+                <p><strong>Promedio:</strong> {{ promedio }}</p>
+                <p><strong>Asistencia:</strong> {{ asistencia }}%</p>
+                <p><strong>Estado:</strong> 
+                    <span class="{{ 'aprobado' if estado == 'APROBADO' else 'reprobado' }}">
+                        {{ estado }}
+                    </span>
+                </p>
+            </div>
+            <div class="button-group">
+                <a href="{{ url_for('ejercicio1') }}" class="btn btn-primary">Volver al Ejercicio 1</a>
+                <a href="{{ url_for('index') }}" class="btn btn-secondary">Volver al Menú</a>
+            </div>
+        </div>
+    </body>
+</html>
